@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-11-30T20:53:27.304280+00:00",
-  "session_date": "2026-11-30",
+  "generated_utc": "2026-12-01T04:30:28.324496+00:00",
+  "session_date": "2026-12-01",
   "mode": "full",
   "run_label": "scheduled",
-  "count": 15,
+  "count": 14,
   "active_count": 0,
-  "no_catalyst_count": 15,
+  "no_catalyst_count": 14,
   "ai_used": true,
   "fresh_window_ok": true,
   "table_filters": {
@@ -22,9 +22,9 @@
     {
       "ticker": "SLGL",
       "name": "Sol-Gel Technologies Ltd.",
-      "changesPercentage": 240.62614,
-      "price": 186.595,
-      "premarket_change": 240.62614,
+      "changesPercentage": 253.85177,
+      "price": 193.84,
+      "premarket_change": 253.85177,
       "market_cap_m": null,
       "wk52_high": 195.0,
       "wk52_low": 34.47,
@@ -52,7 +52,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 240.6% (market voting)",
+          "Gap 253.9% (market voting)",
           "+22"
         ]
       ],
@@ -62,9 +62,9 @@
     {
       "ticker": "RETO",
       "name": "ReTo Eco-Solutions, Inc.",
-      "changesPercentage": 112.59124,
-      "price": 11.65,
-      "premarket_change": 112.59124,
+      "changesPercentage": 116.24088,
+      "price": 11.85,
+      "premarket_change": 116.24088,
       "market_cap_m": null,
       "wk52_high": 417.0,
       "wk52_low": 0.55,
@@ -92,7 +92,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 112.6% (market voting)",
+          "Gap 116.2% (market voting)",
           "+22"
         ]
       ],
@@ -102,9 +102,9 @@
     {
       "ticker": "SMMT",
       "name": "Summit Therapeutics Inc.",
-      "changesPercentage": 90.89089,
-      "price": 20.2917,
-      "premarket_change": 90.89089,
+      "changesPercentage": 92.00378,
+      "price": 20.41,
+      "premarket_change": 92.00378,
       "market_cap_m": null,
       "wk52_high": 29.23,
       "wk52_low": 9.89,
@@ -132,7 +132,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 90.9% (market voting)",
+          "Gap 92.0% (market voting)",
           "+22"
         ]
       ],
@@ -142,9 +142,9 @@
     {
       "ticker": "APUS",
       "name": "Apimeds Pharmaceuticals US, Inc",
-      "changesPercentage": 77.13675,
-      "price": 4.145,
-      "premarket_change": 77.13675,
+      "changesPercentage": 80.34188,
+      "price": 4.22,
+      "premarket_change": 80.34188,
       "market_cap_m": null,
       "wk52_high": 59.7,
       "wk52_low": 1.5,
@@ -172,7 +172,47 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 77.1% (market voting)",
+          "Gap 80.3% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "AEI",
+      "name": "Alset Inc.",
+      "changesPercentage": 78.10945,
+      "price": 3.58,
+      "premarket_change": 78.10945,
+      "market_cap_m": null,
+      "wk52_high": 19.9,
+      "wk52_low": 1.64,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 78.1% (market voting)",
           "+22"
         ]
       ],
@@ -182,9 +222,9 @@
     {
       "ticker": "HCAI",
       "name": "Hauchen AI Parking Management Technology Holding Co., Ltd.",
-      "changesPercentage": 53.75,
-      "price": 3.69,
-      "premarket_change": 53.75,
+      "changesPercentage": 54.16667,
+      "price": 3.7,
+      "premarket_change": 54.16667,
       "market_cap_m": null,
       "wk52_high": 519.8,
       "wk52_low": 2.01,
@@ -212,7 +252,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 53.8% (market voting)",
+          "Gap 54.2% (market voting)",
           "+22"
         ]
       ],
@@ -222,9 +262,9 @@
     {
       "ticker": "CABO",
       "name": "Cable One, Inc.",
-      "changesPercentage": 47.82609,
-      "price": 3.06,
-      "premarket_change": 47.82609,
+      "changesPercentage": 48.79227,
+      "price": 3.08,
+      "premarket_change": 48.79227,
       "market_cap_m": null,
       "wk52_high": 138.0,
       "wk52_low": 1.55,
@@ -252,7 +292,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 47.8% (market voting)",
+          "Gap 48.8% (market voting)",
           "+22"
         ]
       ],
@@ -262,9 +302,9 @@
     {
       "ticker": "CBIO",
       "name": "Crescent Biopharma, Inc.",
-      "changesPercentage": 46.5339,
-      "price": 19.09,
-      "premarket_change": 46.5339,
+      "changesPercentage": 45.30831,
+      "price": 18.97,
+      "premarket_change": 45.30831,
       "market_cap_m": null,
       "wk52_high": 27.41,
       "wk52_low": 8.72,
@@ -292,7 +332,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 46.5% (market voting)",
+          "Gap 45.3% (market voting)",
           "+22"
         ]
       ],
@@ -300,14 +340,14 @@
       "tbreak": []
     },
     {
-      "ticker": "LCU",
-      "name": "Lion Copper Corp.",
-      "changesPercentage": 28.42713,
-      "price": 4.45,
-      "premarket_change": 28.42713,
+      "ticker": "TOPS",
+      "name": "Top Ships Inc.",
+      "changesPercentage": 30.45113,
+      "price": 3.47,
+      "premarket_change": 30.45113,
       "market_cap_m": null,
-      "wk52_high": 8.91,
-      "wk52_low": 2.11,
+      "wk52_high": 74.0,
+      "wk52_low": 1.84,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -326,14 +366,14 @@
       "section": "no_catalyst",
       "cooling": false,
       "info": [],
-      "catalyst_score": 20,
+      "catalyst_score": 21,
       "neglect_score": 0,
       "technical_score": 0,
-      "total": 20,
+      "total": 21,
       "cbreak": [
         [
-          "Gap 28.4% (market voting)",
-          "+20"
+          "Gap 30.5% (market voting)",
+          "+21"
         ]
       ],
       "nbreak": [],
@@ -342,9 +382,9 @@
     {
       "ticker": "PDYN",
       "name": "Palladyne AI Corp.",
-      "changesPercentage": 27.96935,
-      "price": 3.34,
-      "premarket_change": 27.96935,
+      "changesPercentage": 27.20307,
+      "price": 3.32,
+      "premarket_change": 27.20307,
       "market_cap_m": null,
       "wk52_high": 10.0,
       "wk52_low": 2.09,
@@ -372,7 +412,47 @@
       "total": 20,
       "cbreak": [
         [
-          "Gap 28.0% (market voting)",
+          "Gap 27.2% (market voting)",
+          "+20"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "XCH",
+      "name": "XCHG Limited American Depositary Share",
+      "changesPercentage": 26.95652,
+      "price": 7.3,
+      "premarket_change": 26.95652,
+      "market_cap_m": null,
+      "wk52_high": 35.8,
+      "wk52_low": 1.26,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 20,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 20,
+      "cbreak": [
+        [
+          "Gap 27.0% (market voting)",
           "+20"
         ]
       ],
@@ -382,9 +462,9 @@
     {
       "ticker": "ARAY",
       "name": "Accuray Incorporated",
-      "changesPercentage": 27.75102,
-      "price": 3.1299,
-      "premarket_change": 27.75102,
+      "changesPercentage": 26.93878,
+      "price": 3.11,
+      "premarket_change": 26.93878,
       "market_cap_m": null,
       "wk52_high": 45.2,
       "wk52_low": 1.7,
@@ -412,128 +492,8 @@
       "total": 20,
       "cbreak": [
         [
-          "Gap 27.8% (market voting)",
+          "Gap 26.9% (market voting)",
           "+20"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
-      "ticker": "SHAZ",
-      "name": "SharonAI Holdings, Inc. Class A Common Stock",
-      "changesPercentage": 25.63657,
-      "price": 21.681,
-      "premarket_change": 25.63657,
-      "market_cap_m": null,
-      "wk52_high": 97.48,
-      "wk52_low": 14.61,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 19,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 19,
-      "cbreak": [
-        [
-          "Gap 25.6% (market voting)",
-          "+19"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
-      "ticker": "LIND",
-      "name": "Lindblad Expeditions Holdings, Inc.",
-      "changesPercentage": 24.97692,
-      "price": 40.605,
-      "premarket_change": 24.97692,
-      "market_cap_m": null,
-      "wk52_high": 40.72,
-      "wk52_low": 11.72,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 19,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 19,
-      "cbreak": [
-        [
-          "Gap 25.0% (market voting)",
-          "+19"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
-      "ticker": "TOPS",
-      "name": "Top Ships Inc.",
-      "changesPercentage": 24.81203,
-      "price": 3.32,
-      "premarket_change": 24.81203,
-      "market_cap_m": null,
-      "wk52_high": 74.0,
-      "wk52_low": 1.84,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 19,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 19,
-      "cbreak": [
-        [
-          "Gap 24.8% (market voting)",
-          "+19"
         ]
       ],
       "nbreak": [],
@@ -542,9 +502,9 @@
     {
       "ticker": "AIIO",
       "name": "Robo.ai Inc.",
-      "changesPercentage": 24.69304,
-      "price": 9.14,
-      "premarket_change": 24.69304,
+      "changesPercentage": 26.0573,
+      "price": 9.24,
+      "premarket_change": 26.0573,
       "market_cap_m": null,
       "wk52_high": 390.0,
       "wk52_low": 4.23,
@@ -572,7 +532,7 @@
       "total": 19,
       "cbreak": [
         [
-          "Gap 24.7% (market voting)",
+          "Gap 26.1% (market voting)",
           "+19"
         ]
       ],
@@ -580,14 +540,14 @@
       "tbreak": []
     },
     {
-      "ticker": "XCH",
-      "name": "XCHG Limited American Depositary Share",
-      "changesPercentage": 23.65217,
-      "price": 7.11,
-      "premarket_change": 23.65217,
+      "ticker": "TRXB",
+      "name": "TRex Bio Inc.",
+      "changesPercentage": 25.3876,
+      "price": 12.94,
+      "premarket_change": 25.3876,
       "market_cap_m": null,
-      "wk52_high": 35.8,
-      "wk52_low": 1.26,
+      "wk52_high": 16.56,
+      "wk52_low": 8.65,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -606,14 +566,14 @@
       "section": "no_catalyst",
       "cooling": false,
       "info": [],
-      "catalyst_score": 18,
+      "catalyst_score": 19,
       "neglect_score": 0,
       "technical_score": 0,
-      "total": 18,
+      "total": 19,
       "cbreak": [
         [
-          "Gap 23.7% (market voting)",
-          "+18"
+          "Gap 25.4% (market voting)",
+          "+19"
         ]
       ],
       "nbreak": [],
