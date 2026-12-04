@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T16:41:15.252753+00:00",
+  "generated_utc": "2026-12-04T21:51:24.221123+00:00",
   "session_date": "2026-12-04",
   "mode": "refresh",
   "run_label": "scheduled",
-  "count": 39,
+  "count": 43,
   "active_count": 0,
-  "no_catalyst_count": 39,
+  "no_catalyst_count": 43,
   "ai_used": true,
   "fresh_window_ok": true,
   "table_filters": {
@@ -492,6 +492,44 @@
       "tbreak": []
     },
     {
+      "ticker": "VAI",
+      "name": "Valor Energy Inc.",
+      "changesPercentage": 37.65029,
+      "price": 3.5032,
+      "premarket_change": 37.65029,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 37.7% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "FNUC",
       "name": "Frontier Nuclear and Minerals Inc.",
       "changesPercentage": 33.54115,
@@ -692,6 +730,44 @@
       "tbreak": []
     },
     {
+      "ticker": "NCI",
+      "name": "Neo-Concept International Group Holdings Limited",
+      "changesPercentage": 30.6962,
+      "price": 4.13,
+      "premarket_change": 30.6962,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 21,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 21,
+      "cbreak": [
+        [
+          "Gap 30.7% (market voting)",
+          "+21"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "QNT",
       "name": "Quantinuum Inc. Class A Common Stock",
       "changesPercentage": 27.64265,
@@ -805,6 +881,44 @@
       "cbreak": [
         [
           "Gap 25.2% (market voting)",
+          "+19"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "FBYD",
+      "name": "Falcon's Beyond Global, Inc. Class A Common Stock",
+      "changesPercentage": 23.86364,
+      "price": 5.45,
+      "premarket_change": 23.86364,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 19,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 19,
+      "cbreak": [
+        [
+          "Gap 23.9% (market voting)",
           "+19"
         ]
       ],
@@ -1118,6 +1232,44 @@
       "tbreak": []
     },
     {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc. Ordinary Shares",
+      "changesPercentage": 16.94444,
+      "price": 4.21,
+      "premarket_change": 16.94444,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 16,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 16,
+      "cbreak": [
+        [
+          "Gap 16.9% (market voting)",
+          "+16"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "ALVO",
       "name": "Alvotech",
       "changesPercentage": 16.85552,
@@ -1159,22 +1311,22 @@
       "ticker": "DOCU",
       "name": "DocuSign, Inc.",
       "changesPercentage": 16.72941,
-      "price": 89.5548,
+      "price": 88.55,
       "premarket_change": 16.72941,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
       "catalyst_base_points": 0,
       "adr_pct": 4.17,
-      "dollar_volume_m": 545.6,
+      "dollar_volume_m": 892.6,
       "gap_pct": null,
       "above_10": true,
       "above_20": true,
       "above_50": true,
       "above_200": true,
       "neglect": "high",
-      "vol_expansion": 2.4,
-      "rvol": 2.4,
+      "vol_expansion": 3.9,
+      "rvol": 3.9,
       "pct_below_52w_high": -0.1,
       "market_cap_m": 16742.72165,
       "_avg20_vol": 2568216.95,
@@ -1183,25 +1335,25 @@
       "info": [
         [
           "RVOL",
-          "2.4x"
+          "3.9x"
         ],
         [
           "52wk",
           "at highs"
         ]
       ],
-      "catalyst_score": 22,
+      "catalyst_score": 26,
       "neglect_score": 42,
       "technical_score": 25,
-      "total": 89,
+      "total": 93,
       "cbreak": [
         [
           "Gap 16.7% (market voting)",
           "+16"
         ],
         [
-          "Volume 2.4x expansion",
-          "+6"
+          "Volume 3.9x expansion",
+          "+10"
         ]
       ],
       "nbreak": [
@@ -1212,7 +1364,7 @@
       ],
       "tbreak": [
         [
-          "$ vol $546M",
+          "$ vol $893M",
           "+8"
         ],
         [
