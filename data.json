@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-07T21:28:45.226206+00:00",
-  "session_date": "2026-12-07",
+  "generated_utc": "2026-12-08T03:23:20.038398+00:00",
+  "session_date": "2026-12-08",
   "mode": "full",
   "run_label": "scheduled",
   "count": 19,
@@ -180,6 +180,46 @@
       "tbreak": []
     },
     {
+      "ticker": "FVN",
+      "name": "Future Vision II Acquisition Corp.",
+      "changesPercentage": 37.07345,
+      "price": 23.7,
+      "premarket_change": 37.07345,
+      "market_cap_m": null,
+      "wk52_high": 34.99,
+      "wk52_low": 7.835,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 37.1% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "MOD",
       "name": "Modexus Solutions, Inc.",
       "changesPercentage": 32.58994,
@@ -260,46 +300,6 @@
       "tbreak": []
     },
     {
-      "ticker": "CHSN",
-      "name": "Chanson International Holding",
-      "changesPercentage": 31.13924,
-      "price": 5.18,
-      "premarket_change": 31.13924,
-      "market_cap_m": null,
-      "wk52_high": 331.0,
-      "wk52_low": 0.038,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 21,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 21,
-      "cbreak": [
-        [
-          "Gap 31.1% (market voting)",
-          "+21"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
       "ticker": "CD",
       "name": "Chaince Digital Holdings Inc.",
       "changesPercentage": 29.94792,
@@ -334,6 +334,46 @@
         [
           "Gap 29.9% (market voting)",
           "+21"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "CHSN",
+      "name": "Chanson International Holding",
+      "changesPercentage": 28.60759,
+      "price": 5.08,
+      "premarket_change": 28.60759,
+      "market_cap_m": null,
+      "wk52_high": 331.0,
+      "wk52_low": 0.038,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 20,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 20,
+      "cbreak": [
+        [
+          "Gap 28.6% (market voting)",
+          "+20"
         ]
       ],
       "nbreak": [],
@@ -380,14 +420,14 @@
       "tbreak": []
     },
     {
-      "ticker": "RPGL",
-      "name": "Republic Power Group Limited",
-      "changesPercentage": 27.12188,
-      "price": 10.80536,
-      "premarket_change": 27.12188,
+      "ticker": "NORD",
+      "name": "Nordicus Partners Corporation",
+      "changesPercentage": 27.34375,
+      "price": 3.26,
+      "premarket_change": 27.34375,
       "market_cap_m": null,
-      "wk52_high": 23680.0,
-      "wk52_low": 6.0,
+      "wk52_high": 5.15,
+      "wk52_low": 1.48,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -412,7 +452,7 @@
       "total": 20,
       "cbreak": [
         [
-          "Gap 27.1% (market voting)",
+          "Gap 27.3% (market voting)",
           "+20"
         ]
       ],
@@ -500,86 +540,6 @@
       "tbreak": []
     },
     {
-      "ticker": "FVN",
-      "name": "Future Vision II Acquisition Corp.",
-      "changesPercentage": 25.56391,
-      "price": 21.71,
-      "premarket_change": 25.56391,
-      "market_cap_m": null,
-      "wk52_high": 34.99,
-      "wk52_low": 7.835,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 19,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 19,
-      "cbreak": [
-        [
-          "Gap 25.6% (market voting)",
-          "+19"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
-      "ticker": "NORD",
-      "name": "Nordicus Partners Corporation",
-      "changesPercentage": 25.39062,
-      "price": 3.21,
-      "premarket_change": 25.39062,
-      "market_cap_m": null,
-      "wk52_high": 5.15,
-      "wk52_low": 1.48,
-      "catalyst_label": "no_catalyst",
-      "catalyst_tier": null,
-      "catalyst_desc": "No real catalyst",
-      "catalyst_base_points": 0,
-      "adr_pct": null,
-      "dollar_volume_m": null,
-      "gap_pct": null,
-      "above_10": false,
-      "above_20": false,
-      "above_50": false,
-      "above_200": false,
-      "neglect": "low",
-      "vol_expansion": null,
-      "rvol": null,
-      "pct_below_52w_high": null,
-      "section": "no_catalyst",
-      "cooling": false,
-      "info": [],
-      "catalyst_score": 19,
-      "neglect_score": 0,
-      "technical_score": 0,
-      "total": 19,
-      "cbreak": [
-        [
-          "Gap 25.4% (market voting)",
-          "+19"
-        ]
-      ],
-      "nbreak": [],
-      "tbreak": []
-    },
-    {
       "ticker": "LCU",
       "name": "Lion Copper Corp.",
       "changesPercentage": 24.89451,
@@ -614,6 +574,46 @@
         [
           "Gap 24.9% (market voting)",
           "+19"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "RPGL",
+      "name": "Republic Power Group Limited",
+      "changesPercentage": 23.64706,
+      "price": 10.51,
+      "premarket_change": 23.64706,
+      "market_cap_m": null,
+      "wk52_high": 23680.0,
+      "wk52_low": 6.0,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 18,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 18,
+      "cbreak": [
+        [
+          "Gap 23.6% (market voting)",
+          "+18"
         ]
       ],
       "nbreak": [],
