@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-11T06:59:20.856366+00:00",
-  "session_date": "2026-12-11",
-  "mode": "refresh",
+  "generated_utc": "2026-12-12T01:13:47.207161+00:00",
+  "session_date": "2026-12-12",
+  "mode": "full",
   "run_label": "scheduled",
-  "count": 16,
+  "count": 22,
   "active_count": 0,
-  "no_catalyst_count": 16,
+  "no_catalyst_count": 22,
   "ai_used": true,
   "fresh_window_ok": true,
   "table_filters": {
@@ -20,14 +20,14 @@
   },
   "rows": [
     {
-      "ticker": "YSXT",
-      "name": "YSX Tech. Co., Ltd",
-      "changesPercentage": 530.30761,
-      "price": 3.34,
-      "premarket_change": 530.30761,
+      "ticker": "CABO",
+      "name": "Cable One, Inc.",
+      "changesPercentage": 169.16525,
+      "price": 3.95,
+      "premarket_change": 169.16525,
       "market_cap_m": null,
-      "wk52_high": 4.6,
-      "wk52_low": 0.437,
+      "wk52_high": 138.0,
+      "wk52_low": 1.33,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -52,7 +52,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 530.3% (market voting)",
+          "Gap 169.2% (market voting)",
           "+22"
         ]
       ],
@@ -60,14 +60,14 @@
       "tbreak": []
     },
     {
-      "ticker": "SPWR",
-      "name": "SunPower Inc.",
-      "changesPercentage": 40.61896,
-      "price": 7.27,
-      "premarket_change": 40.61896,
+      "ticker": "ZSQR",
+      "name": "Coeptis Therapeutics Holdings, Inc.",
+      "changesPercentage": 79.64072,
+      "price": 3.0,
+      "premarket_change": 79.64072,
       "market_cap_m": null,
-      "wk52_high": 71.75,
-      "wk52_low": 1.605,
+      "wk52_high": 18.8,
+      "wk52_low": 1.27,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -92,7 +92,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 40.6% (market voting)",
+          "Gap 79.6% (market voting)",
           "+22"
         ]
       ],
@@ -100,14 +100,14 @@
       "tbreak": []
     },
     {
-      "ticker": "NCT",
-      "name": "Intercont (Cayman) Limited Ordinary shares",
-      "changesPercentage": 38.20459,
-      "price": 6.62,
-      "premarket_change": 38.20459,
+      "ticker": "TANH",
+      "name": "Tantech Holdings Ltd",
+      "changesPercentage": 60.46759,
+      "price": 45.3,
+      "premarket_change": 60.46759,
       "market_cap_m": null,
-      "wk52_high": 2425.0,
-      "wk52_low": 2.728,
+      "wk52_high": 56.5,
+      "wk52_low": 8.01,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -132,7 +132,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 38.2% (market voting)",
+          "Gap 60.5% (market voting)",
           "+22"
         ]
       ],
@@ -140,14 +140,14 @@
       "tbreak": []
     },
     {
-      "ticker": "APUS",
-      "name": "Apimeds Pharmaceuticals US, Inc",
-      "changesPercentage": 34.92063,
-      "price": 4.25,
-      "premarket_change": 34.92063,
+      "ticker": "SFIX",
+      "name": "Stitch Fix, Inc.",
+      "changesPercentage": 55.40541,
+      "price": 3.45,
+      "premarket_change": 55.40541,
       "market_cap_m": null,
-      "wk52_high": 59.7,
-      "wk52_low": 1.5,
+      "wk52_high": 5.75,
+      "wk52_low": 2.1,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -172,7 +172,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 34.9% (market voting)",
+          "Gap 55.4% (market voting)",
           "+22"
         ]
       ],
@@ -180,14 +180,14 @@
       "tbreak": []
     },
     {
-      "ticker": "VNDA",
-      "name": "Vanda Pharmaceuticals Inc.",
-      "changesPercentage": 31.49883,
-      "price": 5.615,
-      "premarket_change": 31.49883,
+      "ticker": "FISN",
+      "name": "Deep Fission, Inc.",
+      "changesPercentage": 51.78571,
+      "price": 5.1,
+      "premarket_change": 51.78571,
       "market_cap_m": null,
-      "wk52_high": 9.94,
-      "wk52_low": 3.35,
+      "wk52_high": 19.0,
+      "wk52_low": 1.44,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -212,7 +212,7 @@
       "total": 22,
       "cbreak": [
         [
-          "Gap 31.5% (market voting)",
+          "Gap 51.8% (market voting)",
           "+22"
         ]
       ],
@@ -220,14 +220,174 @@
       "tbreak": []
     },
     {
-      "ticker": "AIOK",
-      "name": "AI OKTO Corp.",
-      "changesPercentage": 30.20595,
-      "price": 5.69,
-      "premarket_change": 30.20595,
+      "ticker": "AIIO",
+      "name": "Robo.ai Inc.",
+      "changesPercentage": 46.8232,
+      "price": 10.63,
+      "premarket_change": 46.8232,
       "market_cap_m": null,
-      "wk52_high": 31.09,
-      "wk52_low": 3.9,
+      "wk52_high": 295.0,
+      "wk52_low": 4.23,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 46.8% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "AUC",
+      "name": "ATIF Holdings Limited Ordinary Shares",
+      "changesPercentage": 37.38318,
+      "price": 5.88,
+      "premarket_change": 37.38318,
+      "market_cap_m": null,
+      "wk52_high": 9.5,
+      "wk52_low": 3.22,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 37.4% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "BLIV",
+      "name": "BeLive Holdings",
+      "changesPercentage": 37.16475,
+      "price": 3.58,
+      "premarket_change": 37.16475,
+      "market_cap_m": null,
+      "wk52_high": 4.325,
+      "wk52_low": 1.91,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 37.2% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "VEEA",
+      "name": "Veea Inc.",
+      "changesPercentage": 34.15638,
+      "price": 3.26,
+      "premarket_change": 34.15638,
+      "market_cap_m": null,
+      "wk52_high": 16.44,
+      "wk52_low": 1.34,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 22,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 22,
+      "cbreak": [
+        [
+          "Gap 34.2% (market voting)",
+          "+22"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "PED",
+      "name": "PEDEVCO Corp.",
+      "changesPercentage": 29.98955,
+      "price": 12.44,
+      "premarket_change": 29.98955,
+      "market_cap_m": null,
+      "wk52_high": 18.89,
+      "wk52_low": 8.67,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -252,7 +412,7 @@
       "total": 21,
       "cbreak": [
         [
-          "Gap 30.2% (market voting)",
+          "Gap 30.0% (market voting)",
           "+21"
         ]
       ],
@@ -260,14 +420,14 @@
       "tbreak": []
     },
     {
-      "ticker": "FEIM",
-      "name": "Frequency Electronics, Inc.",
-      "changesPercentage": 29.45341,
-      "price": 78.63,
-      "premarket_change": 29.45341,
+      "ticker": "RPGL",
+      "name": "Republic Power Group Limited",
+      "changesPercentage": 29.98126,
+      "price": 20.81,
+      "premarket_change": 29.98126,
       "market_cap_m": null,
-      "wk52_high": 89.76,
-      "wk52_low": 34.0,
+      "wk52_high": 23680.0,
+      "wk52_low": 6.0,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -292,7 +452,7 @@
       "total": 21,
       "cbreak": [
         [
-          "Gap 29.5% (market voting)",
+          "Gap 30.0% (market voting)",
           "+21"
         ]
       ],
@@ -300,14 +460,14 @@
       "tbreak": []
     },
     {
-      "ticker": "NANO",
-      "name": "Forge Nano Holdings Inc. Common Stock",
-      "changesPercentage": 27.95031,
-      "price": 4.12,
-      "premarket_change": 27.95031,
+      "ticker": "DFSC",
+      "name": "DEFSEC Technologies Inc.",
+      "changesPercentage": 27.3842,
+      "price": 4.675,
+      "premarket_change": 27.3842,
       "market_cap_m": null,
-      "wk52_high": 11.96,
-      "wk52_low": 2.52,
+      "wk52_high": 45.81,
+      "wk52_low": 2.73,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -332,7 +492,7 @@
       "total": 20,
       "cbreak": [
         [
-          "Gap 28.0% (market voting)",
+          "Gap 27.4% (market voting)",
           "+20"
         ]
       ],
@@ -340,14 +500,14 @@
       "tbreak": []
     },
     {
-      "ticker": "BIOA",
-      "name": "BioAge Labs Inc.",
-      "changesPercentage": 26.54206,
-      "price": 6.77,
-      "premarket_change": 26.54206,
+      "ticker": "ALMS",
+      "name": "Alumis Inc.",
+      "changesPercentage": 27.35562,
+      "price": 4.19,
+      "premarket_change": 27.35562,
       "market_cap_m": null,
-      "wk52_high": 25.96,
-      "wk52_low": 4.21,
+      "wk52_high": 31.35,
+      "wk52_low": 3.19,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -372,7 +532,7 @@
       "total": 20,
       "cbreak": [
         [
-          "Gap 26.5% (market voting)",
+          "Gap 27.4% (market voting)",
           "+20"
         ]
       ],
@@ -380,14 +540,14 @@
       "tbreak": []
     },
     {
-      "ticker": "GIBO",
-      "name": "GIBO Holdings Limited",
-      "changesPercentage": 26.21285,
-      "price": 65.82,
-      "premarket_change": 26.21285,
+      "ticker": "MEI",
+      "name": "Methode Electronics, Inc.",
+      "changesPercentage": 26.097,
+      "price": 5.46,
+      "premarket_change": 26.097,
       "market_cap_m": null,
-      "wk52_high": 194.91,
-      "wk52_low": 1.25,
+      "wk52_high": 20.38,
+      "wk52_low": 4.01,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -412,7 +572,7 @@
       "total": 19,
       "cbreak": [
         [
-          "Gap 26.2% (market voting)",
+          "Gap 26.1% (market voting)",
           "+19"
         ]
       ],
@@ -420,14 +580,14 @@
       "tbreak": []
     },
     {
-      "ticker": "VHC",
-      "name": "VirnetX Holding Corp",
-      "changesPercentage": 25.23364,
-      "price": 9.38,
-      "premarket_change": 25.23364,
+      "ticker": "APLM",
+      "name": "Apollomics, Inc.",
+      "changesPercentage": 25.52301,
+      "price": 21.0,
+      "premarket_change": 25.52301,
       "market_cap_m": null,
-      "wk52_high": 23.56,
-      "wk52_low": 6.51,
+      "wk52_high": 28.29,
+      "wk52_low": 12.58,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -452,7 +612,7 @@
       "total": 19,
       "cbreak": [
         [
-          "Gap 25.2% (market voting)",
+          "Gap 25.5% (market voting)",
           "+19"
         ]
       ],
@@ -460,14 +620,14 @@
       "tbreak": []
     },
     {
-      "ticker": "MATW",
-      "name": "Matthews International Corporation",
-      "changesPercentage": 22.58447,
-      "price": 20.68,
-      "premarket_change": 22.58447,
+      "ticker": "SMID",
+      "name": "Smith-Midland Corporation",
+      "changesPercentage": 22.49394,
+      "price": 27.8,
+      "premarket_change": 22.49394,
       "market_cap_m": null,
-      "wk52_high": 30.93,
-      "wk52_low": 16.24,
+      "wk52_high": 40.0,
+      "wk52_low": 18.88,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -492,7 +652,7 @@
       "total": 18,
       "cbreak": [
         [
-          "Gap 22.6% (market voting)",
+          "Gap 22.5% (market voting)",
           "+18"
         ]
       ],
@@ -500,14 +660,94 @@
       "tbreak": []
     },
     {
-      "ticker": "GSIW",
-      "name": "Garden Stage Limited",
-      "changesPercentage": 19.54023,
-      "price": 9.36,
-      "premarket_change": 19.54023,
+      "ticker": "ARL",
+      "name": "American Realty Investors, Inc.",
+      "changesPercentage": 22.08122,
+      "price": 24.05,
+      "premarket_change": 22.08122,
       "market_cap_m": null,
-      "wk52_high": 38.55,
-      "wk52_low": 7.83,
+      "wk52_high": 24.44,
+      "wk52_low": 12.42,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 18,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 18,
+      "cbreak": [
+        [
+          "Gap 22.1% (market voting)",
+          "+18"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "MGRT",
+      "name": "Mega Fortune Company Limited",
+      "changesPercentage": 21.86429,
+      "price": 170.61,
+      "premarket_change": 21.86429,
+      "market_cap_m": null,
+      "wk52_high": 170.61,
+      "wk52_low": 4.04,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 18,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 18,
+      "cbreak": [
+        [
+          "Gap 21.9% (market voting)",
+          "+18"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "RGCO",
+      "name": "RGC Resources, Inc.",
+      "changesPercentage": 20.18957,
+      "price": 25.36,
+      "premarket_change": 20.18957,
+      "market_cap_m": null,
+      "wk52_high": 27.99,
+      "wk52_low": 20.55,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -532,7 +772,7 @@
       "total": 17,
       "cbreak": [
         [
-          "Gap 19.5% (market voting)",
+          "Gap 20.2% (market voting)",
           "+17"
         ]
       ],
@@ -540,14 +780,14 @@
       "tbreak": []
     },
     {
-      "ticker": "ATTT",
-      "name": "Atlas Trinity Tech Limited",
-      "changesPercentage": 18.0602,
-      "price": 3.53,
-      "premarket_change": 18.0602,
+      "ticker": "WHG",
+      "name": "Westwood Holdings Group, Inc.",
+      "changesPercentage": 20.07576,
+      "price": 15.85,
+      "premarket_change": 20.07576,
       "market_cap_m": null,
-      "wk52_high": 5.99,
-      "wk52_low": 1.55,
+      "wk52_high": 20.97,
+      "wk52_low": 12.2785,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -566,28 +806,28 @@
       "section": "no_catalyst",
       "cooling": false,
       "info": [],
-      "catalyst_score": 16,
+      "catalyst_score": 17,
       "neglect_score": 0,
       "technical_score": 0,
-      "total": 16,
+      "total": 17,
       "cbreak": [
         [
-          "Gap 18.1% (market voting)",
-          "+16"
+          "Gap 20.1% (market voting)",
+          "+17"
         ]
       ],
       "nbreak": [],
       "tbreak": []
     },
     {
-      "ticker": "BLIV",
-      "name": "BeLive Holdings",
-      "changesPercentage": 16.85824,
-      "price": 3.05,
-      "premarket_change": 16.85824,
+      "ticker": "FFTT",
+      "name": "Masonglory Limited",
+      "changesPercentage": 18.82086,
+      "price": 5.24,
+      "premarket_change": 18.82086,
       "market_cap_m": null,
-      "wk52_high": 4.325,
-      "wk52_low": 1.91,
+      "wk52_high": 52.8,
+      "wk52_low": 1.73,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -606,28 +846,28 @@
       "section": "no_catalyst",
       "cooling": false,
       "info": [],
-      "catalyst_score": 16,
+      "catalyst_score": 17,
       "neglect_score": 0,
       "technical_score": 0,
-      "total": 16,
+      "total": 17,
       "cbreak": [
         [
-          "Gap 16.9% (market voting)",
-          "+16"
+          "Gap 18.8% (market voting)",
+          "+17"
         ]
       ],
       "nbreak": [],
       "tbreak": []
     },
     {
-      "ticker": "QSPC",
-      "name": "Quantum Space, Inc.",
-      "changesPercentage": 16.58031,
-      "price": 4.5,
-      "premarket_change": 16.58031,
+      "ticker": "ARTV",
+      "name": "Artiva Biotherapeutics, Inc.",
+      "changesPercentage": 17.55725,
+      "price": 4.62,
+      "premarket_change": 17.55725,
       "market_cap_m": null,
-      "wk52_high": 11.43,
-      "wk52_low": 3.65,
+      "wk52_high": 14.53,
+      "wk52_low": 3.08,
       "catalyst_label": "no_catalyst",
       "catalyst_tier": null,
       "catalyst_desc": "No real catalyst",
@@ -652,7 +892,7 @@
       "total": 16,
       "cbreak": [
         [
-          "Gap 16.6% (market voting)",
+          "Gap 17.6% (market voting)",
           "+16"
         ]
       ],
