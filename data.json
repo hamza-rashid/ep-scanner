@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-16T18:41:34.570129+00:00",
+  "generated_utc": "2026-12-16T22:05:02.444431+00:00",
   "session_date": "2026-12-16",
   "mode": "refresh",
   "run_label": "scheduled",
-  "count": 30,
+  "count": 34,
   "active_count": 0,
-  "no_catalyst_count": 30,
+  "no_catalyst_count": 34,
   "ai_used": true,
   "fresh_window_ok": true,
   "table_filters": {
@@ -452,6 +452,82 @@
       "tbreak": []
     },
     {
+      "ticker": "ECOR",
+      "name": "electroCore, Inc.",
+      "changesPercentage": 26.41509,
+      "price": 4.69,
+      "premarket_change": 26.41509,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 20,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 20,
+      "cbreak": [
+        [
+          "Gap 26.4% (market voting)",
+          "+20"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "SFWL",
+      "name": "Shengfeng Development Limited",
+      "changesPercentage": 26.12245,
+      "price": 6.18,
+      "premarket_change": 26.12245,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 19,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 19,
+      "cbreak": [
+        [
+          "Gap 26.1% (market voting)",
+          "+19"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "CCOI",
       "name": "Cogent Communications Holdings, Inc.",
       "changesPercentage": 24.43992,
@@ -606,6 +682,44 @@
       "tbreak": []
     },
     {
+      "ticker": "ZJYL",
+      "name": "Jin Medical International Ltd.",
+      "changesPercentage": 21.98622,
+      "price": 4.25,
+      "premarket_change": 21.98622,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 18,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 18,
+      "cbreak": [
+        [
+          "Gap 22.0% (market voting)",
+          "+18"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "FRSX",
       "name": "Foresight Autonomous Holdings Ltd.",
       "changesPercentage": 21.80943,
@@ -637,6 +751,44 @@
       "cbreak": [
         [
           "Gap 21.8% (market voting)",
+          "+18"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "AGCC",
+      "name": "Agencia Comercial Spirits Ltd",
+      "changesPercentage": 21.68088,
+      "price": 9.99,
+      "premarket_change": 21.68088,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 18,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 18,
+      "cbreak": [
+        [
+          "Gap 21.7% (market voting)",
           "+18"
         ]
       ],
