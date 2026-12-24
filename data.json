@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-24T15:28:23.933252+00:00",
+  "generated_utc": "2026-12-24T19:49:51.025555+00:00",
   "session_date": "2026-12-24",
-  "mode": "full",
+  "mode": "refresh",
   "run_label": "scheduled",
-  "count": 15,
+  "count": 19,
   "active_count": 0,
-  "no_catalyst_count": 15,
+  "no_catalyst_count": 19,
   "ai_used": true,
   "fresh_window_ok": true,
   "table_filters": {
@@ -260,6 +260,44 @@
       "tbreak": []
     },
     {
+      "ticker": "FLD",
+      "name": "Fold Holdings, Inc.",
+      "changesPercentage": 28.10458,
+      "price": 9.8,
+      "premarket_change": 28.10458,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 20,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 20,
+      "cbreak": [
+        [
+          "Gap 28.1% (market voting)",
+          "+20"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "LIMN",
       "name": "Liminatus Pharma, Inc. Class A Common Stock",
       "changesPercentage": 27.275,
@@ -293,6 +331,44 @@
       "cbreak": [
         [
           "Gap 27.3% (market voting)",
+          "+20"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "LBGJ",
+      "name": "Li Bang International Corporation Inc. Ordinary Shares",
+      "changesPercentage": 26.98795,
+      "price": 5.27,
+      "premarket_change": 26.98795,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 20,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 20,
+      "cbreak": [
+        [
+          "Gap 27.0% (market voting)",
           "+20"
         ]
       ],
@@ -340,6 +416,44 @@
       "tbreak": []
     },
     {
+      "ticker": "KXIN",
+      "name": "Kaixin Auto Holdings",
+      "changesPercentage": 25.54113,
+      "price": 5.8,
+      "premarket_change": 25.54113,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 19,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 19,
+      "cbreak": [
+        [
+          "Gap 25.5% (market voting)",
+          "+19"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
       "ticker": "AGLT",
       "name": "Agility Robotics, Inc.",
       "changesPercentage": 20.08253,
@@ -373,6 +487,44 @@
       "cbreak": [
         [
           "Gap 20.1% (market voting)",
+          "+17"
+        ]
+      ],
+      "nbreak": [],
+      "tbreak": []
+    },
+    {
+      "ticker": "MAAS",
+      "name": "Maase Inc.",
+      "changesPercentage": 18.94273,
+      "price": 24.3,
+      "premarket_change": 18.94273,
+      "catalyst_label": "no_catalyst",
+      "catalyst_tier": null,
+      "catalyst_desc": "No real catalyst",
+      "catalyst_base_points": 0,
+      "adr_pct": null,
+      "dollar_volume_m": null,
+      "gap_pct": null,
+      "above_10": false,
+      "above_20": false,
+      "above_50": false,
+      "above_200": false,
+      "neglect": "low",
+      "vol_expansion": null,
+      "rvol": null,
+      "pct_below_52w_high": null,
+      "market_cap_m": null,
+      "section": "no_catalyst",
+      "cooling": false,
+      "info": [],
+      "catalyst_score": 17,
+      "neglect_score": 0,
+      "technical_score": 0,
+      "total": 17,
+      "cbreak": [
+        [
+          "Gap 18.9% (market voting)",
           "+17"
         ]
       ],
